@@ -1,0 +1,5 @@
+{
+  "model": "HistGradientBoostingClassifier",
+  "train_rows": 4000,
+  "test_rows": 1000
+}

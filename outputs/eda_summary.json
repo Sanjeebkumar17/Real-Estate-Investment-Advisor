@@ -1,0 +1,223 @@
+{
+  "q1_price_distribution": {
+    "count": 5000.0,
+    "mean": 204.89,
+    "std": 145.16,
+    "min": 15.32,
+    "25%": 101.78,
+    "50%": 163.2,
+    "75%": 266.39,
+    "max": 677.92
+  },
+  "q2_size_distribution": {
+    "count": 5000.0,
+    "mean": 1808.78,
+    "std": 823.38,
+    "min": 381.0,
+    "25%": 1257.75,
+    "50%": 1753.0,
+    "75%": 2308.0,
+    "max": 4395.0
+  },
+  "q3_psf_by_property_type": {
+    "Apartment": {
+      "mean": 10316.43,
+      "median": 8998.01,
+      "count": 2748
+    },
+    "Independent House": {
+      "mean": 11469.17,
+      "median": 10147.04,
+      "count": 915
+    },
+    "Penthouse": {
+      "mean": 13352.81,
+      "median": 12089.65,
+      "count": 277
+    },
+    "Studio": {
+      "mean": 9687.53,
+      "median": 8320.59,
+      "count": 342
+    },
+    "Villa": {
+      "mean": 12978.11,
+      "median": 11400.65,
+      "count": 718
+    }
+  },
+  "q4_size_price_correlation": 0.7158,
+  "q5_outliers": {
+    "price_per_sqft_outliers": 253,
+    "size_sqft_outliers": 78
+  },
+  "q6_avg_psf_by_state": {
+    "Maharashtra": 15393.26,
+    "Delhi NCR": 14637.59,
+    "Telangana": 9226.51,
+    "Tamil Nadu": 8921.69,
+    "Karnataka": 8829.91,
+    "West Bengal": 7240.07,
+    "Gujarat": 6557.82
+  },
+  "q7_avg_price_by_city": {
+    "Mumbai": 387.16,
+    "New Delhi": 321.23,
+    "Gurugram": 227.63,
+    "Bengaluru": 212.21,
+    "Pune": 186.39,
+    "Chennai": 171.42,
+    "Hyderabad": 169.08,
+    "Kolkata": 134.93,
+    "Ahmedabad": 128.56,
+    "Mysuru": 109.08
+  },
+  "q8_median_age_by_locality_top10": {
+    "Adyar": 18.0,
+    "Koramangala": 18.0,
+    "Whitefield": 18.0,
+    "Sohna Road": 17.5,
+    "Vijayanagar": 17.5,
+    "Velachery": 17.0,
+    "DLF Phase 3": 17.0,
+    "Bandra": 17.0,
+    "Janakpuri": 17.0,
+    "Baner": 17.0
+  },
+  "q9_bhk_by_city": {
+    "1": {
+      "Ahmedabad": 56,
+      "Bengaluru": 99,
+      "Chennai": 85,
+      "Gurugram": 78,
+      "Hyderabad": 120,
+      "Kolkata": 50,
+      "Mumbai": 81,
+      "Mysuru": 74,
+      "New Delhi": 59,
+      "Pune": 68
+    },
+    "2": {
+      "Ahmedabad": 107,
+      "Bengaluru": 154,
+      "Chennai": 162,
+      "Gurugram": 141,
+      "Hyderabad": 211,
+      "Kolkata": 97,
+      "Mumbai": 157,
+      "Mysuru": 161,
+      "New Delhi": 128,
+      "Pune": 174
+    },
+    "3": {
+      "Ahmedabad": 142,
+      "Bengaluru": 159,
+      "Chennai": 177,
+      "Gurugram": 141,
+      "Hyderabad": 206,
+      "Kolkata": 104,
+      "Mumbai": 150,
+      "Mysuru": 157,
+      "New Delhi": 127,
+      "Pune": 197
+    },
+    "4": {
+      "Ahmedabad": 76,
+      "Bengaluru": 106,
+      "Chennai": 115,
+      "Gurugram": 81,
+      "Hyderabad": 121,
+      "Kolkata": 54,
+      "Mumbai": 90,
+      "Mysuru": 86,
+      "New Delhi": 91,
+      "Pune": 97
+    },
+    "5": {
+      "Ahmedabad": 32,
+      "Bengaluru": 23,
+      "Chennai": 38,
+      "Gurugram": 21,
+      "Hyderabad": 35,
+      "Kolkata": 20,
+      "Mumbai": 33,
+      "Mysuru": 20,
+      "New Delhi": 15,
+      "Pune": 24
+    }
+  },
+  "q10_top5_expensive_localities_psf": {
+    "Malad": 24515.91,
+    "Thane West": 22266.26,
+    "Powai": 21644.41,
+    "Bandra": 19623.75,
+    "Janakpuri": 18931.85
+  },
+  "q11_numeric_correlations_with_price_psf": {
+    "BHK": 0.106,
+    "Size_in_SqFt": 0.124,
+    "Price_in_Lakhs": 0.726,
+    "Price_per_SqFt": 1.0,
+    "Age_of_Property": -0.138,
+    "Nearby_Schools": 0.041,
+    "Nearby_Hospitals": 0.006,
+    "Parking_Space": -0.004,
+    "Infrastructure_Score": 0.114,
+    "Future_Price_5Y": 0.72,
+    "Good_Investment": -0.018
+  },
+  "q12_schools_psf_corr": 0.0408,
+  "q13_hospitals_psf_corr": 0.006,
+  "q14_price_by_furnished": {
+    "Fully Furnished": 221.1,
+    "Semi-Furnished": 206.34,
+    "Unfurnished": 192.02
+  },
+  "q15_psf_by_facing": {
+    "East": 11037.35,
+    "North": 11031.03,
+    "North-East": 10938.47,
+    "South": 10791.3,
+    "South-West": 11374.6,
+    "West": 11129.19
+  },
+  "q16_count_by_owner_type": {
+    "Individual": 2140,
+    "Builder": 1809,
+    "Agent": 1051
+  },
+  "q17_count_by_availability": {
+    "Available": 2612,
+    "Under Construction": 1632,
+    "Sold": 756
+  },
+  "q18_price_by_parking": {
+    "0.0": 198.38,
+    "1.0": 205.87,
+    "2.0": 209.81,
+    "3.0": 191.32
+  },
+  "q19_psf_by_amenity_score": {
+    "1": 10894.82,
+    "2": 10932.92,
+    "3": 10835.55,
+    "5": 11725.57
+  },
+  "q20_transport_vs_investment": {
+    "High": {
+      "avg_psf": 11918.703,
+      "good_investment_rate": 0.619,
+      "avg_5y_return_pct": 63.911
+    },
+    "Low": {
+      "avg_psf": 10087.063,
+      "good_investment_rate": 0.075,
+      "avg_5y_return_pct": 55.842
+    },
+    "Medium": {
+      "avg_psf": 10781.16,
+      "good_investment_rate": 0.521,
+      "avg_5y_return_pct": 59.828
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "best_classifier": "HistGradientBoostingClassifier",
+  "best_regressor": "HistGradientBoostingRegressor",
+  "classification_models": {
+    "LogisticRegression": {
+      "accuracy": 0.841,
+      "precision": 0.8257,
+      "recall": 0.8275,
+      "f1_score": 0.8266,
+      "roc_auc": 0.9358,
+      "run_id": "66994a86abda"
+    },
+    "RandomForestClassifier": {
+      "accuracy": 0.929,
+      "precision": 0.9368,
+      "recall": 0.9061,
+      "f1_score": 0.9212,
+      "roc_auc": 0.9829,
+      "run_id": "d6fac79f60bc"
+    },
+    "HistGradientBoostingClassifier": {
+      "accuracy": 0.971,
+      "precision": 0.9735,
+      "recall": 0.9629,
+      "f1_score": 0.9682,
+      "roc_auc": 0.9973,
+      "run_id": "09b2f47f6950"
+    }
+  },
+  "regression_models": {
+    "RidgeRegression": {
+      "rmse": 14.6421,
+      "mae": 10.0236,
+      "r2": 0.9955,
+      "run_id": "6fbb8949e8ef"
+    },
+    "RandomForestRegressor": {
+      "rmse": 15.1568,
+      "mae": 9.9807,
+      "r2": 0.9951,
+      "run_id": "5d87b5d9ddbb"
+    },
+    "HistGradientBoostingRegressor": {
+      "rmse": 6.5367,
+      "mae": 4.0169,
+      "r2": 0.9991,
+      "run_id": "ccb97b7444d2"
+    }
+  },
+  "classifier_feature_importance": [
+    {
+      "feature": "Infrastructure_Score",
+      "importance": 0.19858
+    },
+    {
+      "feature": "Security_Score",
+      "importance": 0.10239
+    },
+    {
+      "feature": "Public_Transport_Accessibility_Low",
+      "importance": 0.06275
+    },
+    {
+      "feature": "Transport_Score",
+      "importance": 0.05728
+    },
+    {
+      "feature": "Price_to_City_Median_Ratio",
+      "importance": 0.0539
+    },
+    {
+      "feature": "Price_per_SqFt",
+      "importance": 0.03455
+    },
+    {
+      "feature": "School_Density_Score",
+      "importance": 0.02921
+    },
+    {
+      "feature": "Age_of_Property",
+      "importance": 0.02918
+    },
+    {
+      "feature": "Year_Built",
+      "importance": 0.02832
+    },
+    {
+      "feature": "Nearby_Schools",
+      "importance": 0.0275
+    },
+    {
+      "feature": "Price_in_Lakhs",
+      "importance": 0.02423
+    },
+    {
+      "feature": "Size_in_SqFt",
+      "importance": 0.02254
+    },
+    {
+      "feature": "Public_Transport_Accessibility_High",
+      "importance": 0.02217
+    },
+    {
+      "feature": "City_Median_PSF",
+      "importance": 0.01909
+    },
+    {
+      "feature": "Nearby_Hospitals",
+      "importance": 0.01774
+    }
+  ],
+  "regressor_feature_importance": [
+    {
+      "feature": "Price_in_Lakhs",
+      "importance": 0.98601
+    },
+    {
+      "feature": "Age_of_Property",
+      "importance": 0.00285
+    },
+    {
+      "feature": "Year_Built",
+      "importance": 0.00281
+    },
+    {
+      "feature": "City_Median_PSF",
+      "importance": 0.00155
+    },
+    {
+      "feature": "Price_to_City_Median_Ratio",
+      "importance": 0.0008
+    },
+    {
+      "feature": "Infrastructure_Score",
+      "importance": 0.00075
+    },
+    {
+      "feature": "Amenity_Score",
+      "importance": 0.00071
+    },
+    {
+      "feature": "City_New Delhi",
+      "importance": 0.00044
+    },
+    {
+      "feature": "Price_per_SqFt",
+      "importance": 0.00037
+    },
+    {
+      "feature": "Size_in_SqFt",
+      "importance": 0.00036
+    },
+    {
+      "feature": "City_Bengaluru",
+      "importance": 0.00027
+    },
+    {
+      "feature": "Transport_Score",
+      "importance": 0.00015
+    },
+    {
+      "feature": "Total_Floors",
+      "importance": 0.00015
+    },
+    {
+      "feature": "School_Density_Score",
+      "importance": 0.00013
+    },
+    {
+      "feature": "Nearby_Schools",
+      "importance": 0.00012
+    }
+  ],
+  "xgboost_available": false,
+  "mlflow_available": false
+}
